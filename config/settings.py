@@ -31,7 +31,7 @@ SECRET_KEY = os.getenv('SECRET_KEY', 'una_clave_de_respaldo_por_si_acaso')
 DEBUG = os.getenv('DEBUG', 'False') == 'True'
 
 # Permitimos que cualquier dominio se conecte (necesario para Render)
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ['beatweb1.onrender.com', '127.0.0.1', 'localhost']
 
 # Application definition
 
